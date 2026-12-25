@@ -12,11 +12,6 @@
 ├── flow.py                 # Train / validation / test flow logic
 ├── pipeline.py             # Main script
 ├── utils.py   
-├── process_nh3.py              
-├── process_nox.py                 
-├── process_no2_o3.py                
-├── process_nitrate.py                 
-├── process_oh.py             
 └── README.md       
 ```
 ## Requirements
