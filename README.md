@@ -41,7 +41,6 @@ Use the script below to preprocess pollutant `.csv` files into model-ready tenso
 python process_pollutant.py
 ```
 By using preprocessing files to process the pollutant dataset and the meteorological dataset
-`data/dataset/saved/normalization_params_.pt`.
 
 ## How to Run the Code
 Run the code below to train and evaluate
